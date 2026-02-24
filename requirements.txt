@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-qdrant
+langgraph
+chainlit
+qdrant-client
+python-dotenv
+unidecode
+pypdf
